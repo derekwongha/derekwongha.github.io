@@ -1,0 +1,15 @@
+.enquiry-hero { background: radial-gradient(circle at 82% 20%, #f1e5fb 0, transparent 28%), linear-gradient(135deg, #fff 0%, #f6f8fb 58%, #e8f1ec 100%); }
+.enquiry-video { margin-top: 1.5rem; }
+.enquiry-video video { display: block; width: 100%; aspect-ratio: 16 / 9; }
+.enquiry-video-note { margin-top: 0.9rem; color: var(--muted); line-height: 1.6; }
+.enquiry-breaks { display: grid; gap: 1.4rem; }
+.enquiry-break { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 1.5rem; align-items: start; padding: 1.4rem; background: white; border: 1px solid var(--line); border-radius: 0.9rem; }
+.enquiry-break h3 { margin: 0 0 0.75rem; }
+.enquiry-break dl { margin: 0; display: grid; gap: 0.6rem; }
+.enquiry-break dt { font-size: 0.8rem; font-weight: 900; letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent); }
+.enquiry-break dd { margin: 0; line-height: 1.55; }
+.enquiry-break figure { margin: 0; }
+.enquiry-break figure a { display: block; margin-bottom: 0.6rem; background: #e5e9f1; border: 1px solid var(--line); border-radius: 0.6rem; overflow: hidden; }
+.enquiry-break img { display: block; width: 100%; height: auto; }
+.enquiry-break figcaption { color: var(--muted); font-size: 0.9rem; line-height: 1.5; }
+@media (max-width: 900px) { .enquiry-break { grid-template-columns: 1fr; } }

@@ -16,6 +16,7 @@ export default defineConfig({
         hopehands: resolve(rootDirectory, 'projects/hopehands/index.html'),
         silentlibrary: resolve(rootDirectory, 'projects/silentlibrary/index.html'),
         localai: resolve(rootDirectory, 'projects/localai/index.html'),
+        enquiry: resolve(rootDirectory, 'projects/enquiry-followup/index.html'),
       },
     },
   },

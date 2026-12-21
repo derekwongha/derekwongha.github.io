@@ -6,7 +6,7 @@ function Projects() {
   return (
     <section className="section" id="projects" aria-labelledby="projects-heading">
       <div className="container">
-        <SectionHeading eyebrow="Selected work" title="Projects built around real workflows" introduction="A flagship full-stack project supported by focused coursework that shows technical progression." titleId="projects-heading" />
+        <SectionHeading eyebrow="Selected work" title="Projects built around real workflows" introduction="Automation and web projects built around real business workflows." titleId="projects-heading" />
         <div className="projects-grid">
           {projects.map((project) => <ProjectCard project={project} key={project.title} />)}
         </div>

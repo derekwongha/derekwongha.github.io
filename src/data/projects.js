@@ -10,6 +10,15 @@ const projects = [
     featured: true,
   },
   {
+    title: 'Enquiry Follow-up System',
+    type: 'No-code automation project',
+    summary: 'An enquiry workflow for small businesses: an automatic email and WhatsApp reply within seconds, one Sheet showing who still needs a personal reply, a daily list, and a watchdog if the automation stops. Built, then broken six ways and fixed.',
+    technologies: ['Make', 'Google Sheets', 'Apps Script', 'Gmail', 'WhatsApp API'],
+    visualLabel: 'Automation · tested by breaking it',
+    caseStudyUrl: '/projects/enquiry-followup/',
+    videoUrl: 'https://youtu.be/wHOxJYKaofU',
+  },
+  {
     title: 'SmartShop AI',
     type: 'Supporting project',
     summary: 'A grounded AI-assisted shopping demonstration with a 50-product synthetic catalogue, provider fallback, deterministic degradation, and verified backend testing.',

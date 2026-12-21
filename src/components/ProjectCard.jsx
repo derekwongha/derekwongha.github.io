@@ -24,6 +24,8 @@ function ProjectCard({ project }) {
           )}
           {project.sourceUrl ? (
             <a className="text-link" href={project.sourceUrl} target="_blank" rel="noreferrer">View Source</a>
+          ) : project.videoUrl ? (
+            <a className="text-link" href={project.videoUrl} target="_blank" rel="noreferrer">Watch Video</a>
           ) : (
             <button className="text-link text-link--disabled" type="button" disabled title="Source link coming later">
               View Source
