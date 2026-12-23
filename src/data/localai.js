@@ -1,5 +1,5 @@
 export const localAiMetrics = [
-  ['250+', 'listings screened in the first week'],
+  ['3,268', 'listings tracked since 30 Sep 2026'],
   ['33 / 33', 'jobs recovered in one run, 0 timeouts'],
   ['~156 s', 'measured local analysis per job'],
   ['0', 'applications sent without my decision'],
