@@ -6,7 +6,7 @@ function Hero() {
           <p className="eyebrow">Derek Wong · Portfolio</p>
           <h1 id="hero-title">Digital Solutions &amp; Automation <span>for Small Businesses</span></h1>
           <p className="hero-lead">
-            Career changer from defence engineering. I build automations and web apps for everyday business workflows, then test them by trying to break them. Make, Google Workspace, React and Django.
+            Career changer from defence engineering. I build automations and web apps for everyday business workflows, then test them by trying to break them. Make, GoHighLevel, Google Workspace, React and Django.
           </p>
           <div className="hero-actions">
             <a className="button button--primary" href="#projects">View Projects</a>
@@ -17,9 +17,9 @@ function Hero() {
         <div className="hero-panel" aria-label="Development focus">
           <p>Career snapshot</p>
           <strong>Full-stack diploma completed</strong>
-          <strong>Six published projects</strong>
+          <strong>Seven published projects</strong>
           <strong>20+ years of technical operations</strong>
-          <span>Make · React · Django</span>
+          <span>Make · GoHighLevel · React · Django</span>
           <small>Open to junior, contract, project-based and permanent opportunities.</small>
         </div>
       </div>
