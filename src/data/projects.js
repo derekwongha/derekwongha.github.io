@@ -16,7 +16,7 @@ const projects = [
     technologies: ['Make', 'Google Sheets', 'Apps Script', 'Gmail', 'WhatsApp API'],
     visualLabel: 'Automation · tested by breaking it',
     caseStudyUrl: '/projects/enquiry-followup/',
-    videoUrl: 'https://youtu.be/wHOxJYKaofU',
+    videoUrl: 'https://youtu.be/gFivhVL8h2s',
   },
   {
     title: 'SmartShop AI',

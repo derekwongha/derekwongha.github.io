@@ -3,7 +3,7 @@ import Header from '../components/Header.jsx'
 import { enquiryBreaks, enquiryMetrics, enquiryStack } from '../data/enquiry.js'
 
 const mediaRoot = '/projects/enquiry-followup'
-const youtubeUrl = 'https://youtu.be/wHOxJYKaofU'
+const youtubeUrl = 'https://youtu.be/gFivhVL8h2s'
 
 function CaseSection({ id, eyebrow, title, introduction, children, tinted = false }) {
   return (
@@ -78,7 +78,7 @@ function EnquiryCaseStudy() {
               Your browser cannot play this video. <a href={youtubeUrl}>Watch it on YouTube</a>.
             </video>
           </div>
-          <p className="enquiry-video-note">Silent, with captions. An earlier 2-minute version is on <a href={youtubeUrl} target="_blank" rel="noreferrer">YouTube</a>. Phone numbers are masked throughout.</p>
+          <p className="enquiry-video-note">Silent, with captions. Also on <a href={youtubeUrl} target="_blank" rel="noreferrer">YouTube</a>. Phone numbers are masked throughout.</p>
         </CaseSection>
 
         <CaseSection id="breaks" eyebrow="What broke and how I fixed it" title="I tried to break it six ways" introduction="Building the main flow was quick. The real work was finding how it fails and proving each fix. Each problem below was found in review or by a deliberate test, fixed, and tested again.">
@@ -109,7 +109,7 @@ function EnquiryCaseStudy() {
           <div className="case-long-copy"><p>I built the scenario module by module in Make, with Claude as a guide. I designed the tests, ran every one and checked every result. Claude also made two repetitive edits that I approved, and one of its suggestions (date sorting) was the bug my test caught in problem 6.</p></div>
         </CaseSection>
 
-        <section className="case-actions" aria-labelledby="next-heading"><div className="container case-actions__inner"><div><p className="eyebrow">Explore further</p><h2 id="next-heading">Watch the walkthrough or return to the portfolio</h2></div><div className="hero-actions"><a className="button button--primary" href={youtubeUrl} target="_blank" rel="noreferrer">Watch the longer version on YouTube</a><a className="button button--secondary" href="/#projects">Back to all projects</a></div></div></section>
+        <section className="case-actions" aria-labelledby="next-heading"><div className="container case-actions__inner"><div><p className="eyebrow">Explore further</p><h2 id="next-heading">Watch the walkthrough or return to the portfolio</h2></div><div className="hero-actions"><a className="button button--primary" href={youtubeUrl} target="_blank" rel="noreferrer">Watch on YouTube</a><a className="button button--secondary" href="/#projects">Back to all projects</a></div></div></section>
       </main>
       <Footer />
     </>
