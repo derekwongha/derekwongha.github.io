@@ -17,6 +17,7 @@ export default defineConfig({
         silentlibrary: resolve(rootDirectory, 'projects/silentlibrary/index.html'),
         localai: resolve(rootDirectory, 'projects/localai/index.html'),
         enquiry: resolve(rootDirectory, 'projects/enquiry-followup/index.html'),
+        tuition: resolve(rootDirectory, 'projects/tuition-centre/index.html'),
       },
     },
   },

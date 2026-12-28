@@ -1,0 +1,29 @@
+.tuition-hero { background: radial-gradient(circle at 82% 20%, #fdf0cf 0, transparent 28%), linear-gradient(135deg, #fff 0%, #f6f8fb 58%, #e5edfb 100%); }
+.tuition-journey { display: grid; gap: 0.8rem; margin: 0; padding: 0; list-style: none; }
+.tuition-journey li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) 8.5rem; gap: 1.2rem; align-items: center; padding: 1rem 1.2rem; background: white; border: 1px solid var(--line); border-radius: 0.8rem; line-height: 1.55; }
+.tuition-journey strong { line-height: 1.45; }
+.tuition-who { justify-self: end; padding: 0.3rem 0.75rem; border-radius: 2rem; background: #e5edfb; color: #1f3f94; font-size: 0.85rem; font-weight: 700; white-space: nowrap; }
+.tuition-who--person { background: #fdf0cf; color: #6b4a00; }
+.tuition-phones { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.2rem; margin-top: 1.8rem; }
+.tuition-phones figure, .tuition-screens figure { margin: 0; }
+.tuition-phones img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 1rem; }
+.tuition-phones figcaption, .tuition-screens figcaption { margin-top: 0.6rem; color: var(--muted); font-size: 0.92rem; line-height: 1.5; }
+.tuition-videos { display: grid; grid-template-columns: repeat(2, minmax(0, 21rem)); gap: 2.5rem; justify-content: center; }
+.tuition-videos video { display: block; width: 100%; aspect-ratio: 9 / 16; border-radius: 1rem; background: #14214a; }
+.tuition-videos h3 { margin: 0 0 0.8rem; }
+.tuition-videos p { color: var(--muted); line-height: 1.55; }
+.tuition-screens { display: grid; gap: 2rem; }
+.tuition-screens a { display: block; overflow: hidden; background: white; border: 1px solid var(--line); border-radius: 0.8rem; }
+.tuition-screens img { display: block; width: 100%; height: auto; }
+.tuition-screens__pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem; align-items: start; }
+.tuition-screens__pair img { height: 34rem; object-fit: contain; }
+.tuition-screens__narrow { max-width: 46rem; }
+.tuition-list { margin: 0; padding-left: 1.1rem; display: grid; gap: 0.6rem; line-height: 1.55; }
+@media (max-width: 900px) {
+  .tuition-phones { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tuition-journey li { grid-template-columns: 1fr; gap: 0.5rem; }
+  .tuition-who { justify-self: start; }
+  .tuition-videos, .tuition-screens__pair { grid-template-columns: minmax(0, 1fr); }
+  .tuition-videos { max-width: 21rem; margin-inline: auto; }
+  .tuition-screens__pair img { height: auto; }
+}

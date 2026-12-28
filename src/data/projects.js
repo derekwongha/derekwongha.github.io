@@ -10,6 +10,15 @@ const projects = [
     featured: true,
   },
   {
+    title: 'Tuition Centre Trial-Class System',
+    type: 'CRM and automation project',
+    summary: 'A parent asks on WhatsApp, books a trial class herself and gets a reminder. The centre sees every family on one board, and staff are reminded who to call. Demo with an invented centre and made-up families.',
+    technologies: ['GoHighLevel', 'WhatsApp Business', 'CRM', 'Booking calendar'],
+    visualLabel: 'From first message to first class',
+    caseStudyUrl: '/projects/tuition-centre/',
+    videoUrl: '/projects/tuition-centre/#video',
+  },
+  {
     title: 'Enquiry Follow-up System',
     type: 'No-code automation project',
     summary: 'An enquiry workflow for small businesses: an automatic email and WhatsApp reply within seconds, one Sheet showing who still needs a personal reply, a daily list, and a watchdog if the automation stops. Built, then broken six ways and fixed.',
