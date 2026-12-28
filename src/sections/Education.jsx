@@ -1,8 +1,8 @@
 import SectionHeading from '../components/SectionHeading.jsx'
 
 const certifications = [
-  'Certified Scrum Product Owner',
-  'Certified in Cybersecurity (ISC2)',
+  'Certified Scrum Product Owner (now lapsed)',
+  'Certified in Cybersecurity (ISC2, now lapsed)',
   'EC-Council Certified Network Defender — Certificate of Attendance',
   'Analytics: From Data to Insights — NUS School of Computing',
   'Certificate in Methods of Instruction',

@@ -49,7 +49,7 @@ function EnquiryCaseStudy() {
               <p className="eyebrow">No-code automation project</p>
               <h1 id="case-title">Enquiry Follow-up System</h1>
               <p className="case-hero__lead">An enquiry workflow for a small business: every customer gets an automatic reply within seconds, and the owner always knows who is still waiting for a personal reply. I built it, then tried to break it.</p>
-              <div className="hero-actions"><a className="button button--primary" href="#video">Watch the 2-minute walkthrough</a></div>
+              <div className="hero-actions"><a className="button button--primary" href="#video">Watch the 90-second walkthrough</a></div>
             </div>
             <aside className="case-status" aria-label="Project status">
               <span>Project status</span><strong>Built and tested as a demo</strong>
@@ -71,14 +71,14 @@ function EnquiryCaseStudy() {
           <div className="case-card-grid">{workflow.map(([title, text]) => <article className="case-card" key={title}><h3>{title}</h3><p>{text}</p></article>)}</div>
         </CaseSection>
 
-        <CaseSection id="video" eyebrow="Walkthrough" title="Two minutes: six problems, each fix and its proof" tinted>
+        <CaseSection id="video" eyebrow="Walkthrough" title="Ninety seconds: six problems, each fix and its proof" tinted>
           <div className="video-frame enquiry-video">
             <video controls preload="metadata" playsInline>
               <source src={`${mediaRoot}/video/enquiry-followup-demo.mp4`} type="video/mp4" />
               Your browser cannot play this video. <a href={youtubeUrl}>Watch it on YouTube</a>.
             </video>
           </div>
-          <p className="enquiry-video-note">Silent, with captions. Also on <a href={youtubeUrl} target="_blank" rel="noreferrer">YouTube</a>. Phone numbers are masked throughout.</p>
+          <p className="enquiry-video-note">Silent, with captions. An earlier 2-minute version is on <a href={youtubeUrl} target="_blank" rel="noreferrer">YouTube</a>. Phone numbers are masked throughout.</p>
         </CaseSection>
 
         <CaseSection id="breaks" eyebrow="What broke and how I fixed it" title="I tried to break it six ways" introduction="Building the main flow was quick. The real work was finding how it fails and proving each fix. Each problem below was found in review or by a deliberate test, fixed, and tested again.">
@@ -109,7 +109,7 @@ function EnquiryCaseStudy() {
           <div className="case-long-copy"><p>I built the scenario module by module in Make, with Claude as a guide. I designed the tests, ran every one and checked every result. Claude also made two repetitive edits that I approved, and one of its suggestions (date sorting) was the bug my test caught in problem 6.</p></div>
         </CaseSection>
 
-        <section className="case-actions" aria-labelledby="next-heading"><div className="container case-actions__inner"><div><p className="eyebrow">Explore further</p><h2 id="next-heading">Watch the walkthrough or return to the portfolio</h2></div><div className="hero-actions"><a className="button button--primary" href={youtubeUrl} target="_blank" rel="noreferrer">Watch on YouTube</a><a className="button button--secondary" href="/#projects">Back to all projects</a></div></div></section>
+        <section className="case-actions" aria-labelledby="next-heading"><div className="container case-actions__inner"><div><p className="eyebrow">Explore further</p><h2 id="next-heading">Watch the walkthrough or return to the portfolio</h2></div><div className="hero-actions"><a className="button button--primary" href={youtubeUrl} target="_blank" rel="noreferrer">Watch the longer version on YouTube</a><a className="button button--secondary" href="/#projects">Back to all projects</a></div></div></section>
       </main>
       <Footer />
     </>
