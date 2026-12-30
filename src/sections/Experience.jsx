@@ -33,7 +33,7 @@ function Experience() {
         <aside className="achievements" aria-labelledby="achievements-heading">
           <p className="eyebrow">Awards</p>
           <h3 id="achievements-heading">Recognised for learning, teaching and improving how things are done</h3>
-          <ul><li><strong>DSTA Innovation Award:</strong> introduced commercial technologies that cut cost and procurement lead time</li><li><strong>Competent Instructor Award:</strong> Republic of Singapore Navy</li><li><strong>Best Trainee:</strong> Naval System Specialist (Weapon Control System) Class V (2000) and Class III (2003), Republic of Singapore Navy</li><li><strong>Director's List</strong> (top 10% of cohort): Temasek Polytechnic, 1997/98, 1998/99 and 1999/00</li></ul>
+          <ul><li><strong>DSTA Innovation Award:</strong> introduced commercial technologies that cut cost and procurement lead time</li><li><strong>Competent Instructor Award:</strong> Republic of Singapore Navy</li><li><strong>Best Trainee:</strong> Naval System Specialist (WCS) Class V (2000) and Class III (2003), Republic of Singapore Navy</li><li><strong>Director's List</strong> (top 10% of cohort): Temasek Polytechnic, 1997/98, 1998/99 and 1999/00</li></ul>
         </aside>
       </div>
     </section>
