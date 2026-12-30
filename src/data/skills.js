@@ -1,5 +1,5 @@
 const skills = [
-  ['Automation and CRM', ['Make', 'GoHighLevel', 'WhatsApp Business', 'Google Apps Script', 'Webhooks', 'HubSpot CRM']],
+  ['Automation and CRM', ['n8n', 'Make', 'GoHighLevel', 'WhatsApp Business', 'Google Apps Script', 'Webhooks', 'HubSpot CRM']],
   ['Frontend', ['HTML', 'CSS', 'JavaScript', 'React', 'Vite', 'Bootstrap', 'Responsive UI', 'Semantic templates']],
   ['Backend', ['Python', 'Django', 'Django REST Framework', 'REST APIs', 'JWT authentication']],
   ['Database and integration', ['MySQL', 'SQL', 'Django ORM', 'Google Maps API', 'Gemini API', 'Gmail API (OAuth)', 'SQLite', 'Local LLM (LM Studio)']],

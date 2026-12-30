@@ -18,6 +18,7 @@ export default defineConfig({
         localai: resolve(rootDirectory, 'projects/localai/index.html'),
         enquiry: resolve(rootDirectory, 'projects/enquiry-followup/index.html'),
         tuition: resolve(rootDirectory, 'projects/tuition-centre/index.html'),
+        quote: resolve(rootDirectory, 'projects/whatsapp-quote/index.html'),
       },
     },
   },

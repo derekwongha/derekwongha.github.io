@@ -10,6 +10,15 @@ const projects = [
     featured: true,
   },
   {
+    title: 'WhatsApp Quote Assistant',
+    type: 'AI and automation project',
+    summary: 'A customer asks a handyman about several jobs on WhatsApp. AI lists them, he prices them on his phone, and the quote can\'t go out until every item has an answer. Demo with an invented business and made-up customers.',
+    technologies: ['n8n', 'React', 'Gemini API', 'WhatsApp API', 'Google Sheets'],
+    visualLabel: 'AI reads · code checks · a person decides',
+    caseStudyUrl: '/projects/whatsapp-quote/',
+    videoUrl: '/projects/whatsapp-quote/#video',
+  },
+  {
     title: 'Tuition Centre Trial-Class System',
     type: 'CRM and automation project',
     summary: 'A parent asks on WhatsApp, books a trial class herself and gets a reminder. The centre sees every family on one board, and staff are reminded who to call. Demo with an invented centre and made-up families.',
