@@ -6,7 +6,7 @@ const skills = [
   ['Application development', ['Authentication', 'Role-based access', 'CRUD', 'Search and filtering', 'Forms', 'File uploads', 'External-service integration']],
   ['Analysis and design', ['Requirements analysis', 'UML', 'Use cases', 'ERD', 'Data dictionaries', 'Wireframes', 'Architecture diagrams']],
   ['Testing and delivery', ['Django automated testing', 'Functional testing', 'Integration verification', 'Responsive review', 'Git', 'GitHub', 'GitHub Pages', 'Agile/Scrum', 'Hybrid SDLC']],
-  ['Other engineering tools', ['C++', 'C#', 'MATLAB', 'AutoCAD', 'PSPICE/LTSpice', 'Microsoft Office', 'Adobe Photoshop', 'LECTORA']],
+  ['Other engineering tools', ['C++', 'C#', 'MATLAB', 'AutoCAD', 'PSPICE/LTSpice', 'Microsoft Office', 'Adobe Photoshop']],
 ]
 
 export default skills

@@ -6,6 +6,7 @@ import Education from './sections/Education.jsx'
 import Experience from './sections/Experience.jsx'
 import Hero from './sections/Hero.jsx'
 import Projects from './sections/Projects.jsx'
+import Services from './sections/Services.jsx'
 import Skills from './sections/Skills.jsx'
 
 function App() {
@@ -15,6 +16,7 @@ function App() {
       <Header />
       <main id="main-content">
         <Hero />
+        <Services />
         <About />
         <Skills />
         <Projects />
